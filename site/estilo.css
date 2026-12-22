@@ -546,7 +546,6 @@ main {
   padding: 64px;
   border-radius: 64px;
   color: #fff;
-  background: #171717;
   scroll-margin-top: 78px;
 }
 .projeto:first-of-type {
@@ -559,10 +558,13 @@ main {
   inset: 0;
   width: 100%;
   height: 100%;
-  border-radius: inherit;
 }
+/* A máscara junta a foto e o escurecido antes de arredondar: um a um, a foto clara vaza num fio na borda. */
 .projeto picture {
   z-index: -1;
+  border-radius: inherit;
+  background: #171717;
+  mask: linear-gradient(#000 0 0);
 }
 .projeto picture img {
   object-fit: cover;
