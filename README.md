@@ -22,6 +22,10 @@ npx serve site
 npx wrangler pages deploy site --project-name=vida-em-bh --branch=main
 ```
 
+Cada push na `main` também publica sozinho (`.github/workflows/publicar.yml`), desde que o repositório tenha os segredos `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`.
+
+Os projetos voltam para cá por dois links: "Parte do Vida em BH" no rodapé e "Outros projetos de BH" no menu. Se o endereço mudar, trocar nos três.
+
 É Cloudflare Pages clássico: não converter em Worker.
 
 ## Fotos e fontes
