@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vida em BH · Projetos para Belo Horizonte</title>
+    <meta
+      name="description"
+      content="Encontre um bairro para morar, saiba quando seu ônibus chega e veja como está a segurança em Belo Horizonte. De graça e sem cadastro."
+    />
+    <meta name="theme-color" content="#080808" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preload" href="fontes/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fontes/serifa.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="tema.js"></script>
+    <link rel="stylesheet" href="estilo.css" />
+    <script src="central.js" defer></script>
+  </head>
+  <body id="inicio">
+    <p class="notice">Projetos independentes para Belo Horizonte</p>
+    <div class="frame">
+      <header>
+        <a class="brand" href="#inicio" aria-label="Vida em BH · início">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M1 16Q6 0 12 16Q17 4 23 16M1 20Q6 4 12 20Q17 8 23 20" />
+          </svg>
+          Vida em BH
+        </a>
+        <button type="button" class="blue" data-abrir="links">Menu</button>
+      </header>
+      <main>
+        <nav class="seg" aria-label="Temas">
+          <a href="#moradia">Moradia</a>
+          <a href="#transporte">Transporte</a>
+          <a href="#seguranca">Segurança</a>
+        </nav>
+        <section class="projeto" id="moradia">
+          <picture>
+            <source media="(max-width: 720px)" srcset="fotos/edificio-celular.webp" />
+            <img src="fotos/edificio.webp" alt="Edifício Niemeyer" />
+          </picture>
+          <div>
+            <h1>Encontre o bairro certo para você</h1>
+            <p>
+              Compare bairros pelo preço dos imóveis, pelo tempo de viagem e pelo que você precisa por perto.
+            </p>
+            <a class="abrir" href="https://morar-onde-uai.pages.dev/">
+              <img src="icones/morar.svg" alt="" />
+              Morar onde, uai?
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg>
+            </a>
+          </div>
+          <div class="attr">
+            <button type="button" class="info" aria-label="Crédito da foto" aria-expanded="false">
+              <svg viewBox="0 0 18 18" width="18" height="18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="7.75" stroke="currentColor" stroke-width="1.35" />
+                <circle cx="9" cy="5.65" r="1" fill="currentColor" />
+                <path d="M9 8.4v4.15" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              </svg>
+            </button>
+            <span>Edifício Niemeyer · Foto de Pedro Vilela / Ministério do Turismo. Domínio público.</span>
+          </div>
+        </section>
+        <section class="projeto" id="transporte">
+          <picture>
+            <source media="(max-width: 720px)" srcset="fotos/move-celular.webp" />
+            <img src="fotos/move.webp" alt="Ônibus do MOVE" loading="lazy" />
+          </picture>
+          <div>
+            <h2>Saiba quando seu ônibus chega</h2>
+            <p>Veja quantos minutos faltam para o seu ônibus chegar, direto na tela do computador.</p>
+            <a class="abrir" href="https://cadeobusao.pages.dev/">
+              <img src="icones/busao.webp" alt="" />
+              Uai, cadê o busão?
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg>
+            </a>
+          </div>
+          <div class="attr">
+            <button type="button" class="info" aria-label="Crédito da foto" aria-expanded="false">
+              <svg viewBox="0 0 18 18" width="18" height="18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="7.75" stroke="currentColor" stroke-width="1.35" />
+                <circle cx="9" cy="5.65" r="1" fill="currentColor" />
+                <path d="M9 8.4v4.15" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              </svg>
+            </button>
+            <span
+              >Ônibus do MOVE · Foto de
+              <a href="https://commons.wikimedia.org/wiki/File:Move_Articulado_BHTRANS.jpg"
+                >Felipe Fernandes Ladislau</a
+              >. Recorte e redimensionamento sob
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>.</span
+            >
+          </div>
+        </section>
+        <section class="projeto" id="seguranca">
+          <picture>
+            <source media="(max-width: 720px)" srcset="fotos/vista-noturna-celular.webp" />
+            <img src="fotos/vista-noturna.webp" alt="Belo Horizonte ao anoitecer" loading="lazy" />
+          </picture>
+          <div>
+            <h2>Como está a segurança em BH?</h2>
+            <p>Veja onde e quando acontecem furtos e roubos, e se eles caíram ou subiram no seu bairro.</p>
+            <a class="abrir" href="https://bh-em-foco.pages.dev/">
+              <img src="icones/foco.svg" alt="" />
+              BH em Foco
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg>
+            </a>
+          </div>
+          <div class="attr">
+            <button type="button" class="info" aria-label="Crédito da foto" aria-expanded="false">
+              <svg viewBox="0 0 18 18" width="18" height="18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="7.75" stroke="currentColor" stroke-width="1.35" />
+                <circle cx="9" cy="5.65" r="1" fill="currentColor" />
+                <path d="M9 8.4v4.15" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              </svg>
+            </button>
+            <span
+              >Belo Horizonte ao anoitecer · Foto de Pedro Vilela / Ministério do Turismo. Domínio
+              público.</span
+            >
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="rodape">
+      <div class="rodape-linha">
+        <p class="rodape-selo">
+          <span class="selo"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M1 16Q6 0 12 16Q17 4 23 16M1 20Q6 4 12 20Q17 8 23 20" /></svg
+          ></span>
+          Projetos independentes, com dados públicos
+        </p>
+        <nav class="rodape-links" aria-label="Rodapé">
+          <button type="button" data-abrir="sobre">Sobre</button>
+          <button type="button" data-abrir="privacidade">Privacidade</button>
+        </nav>
+        <p class="rodape-feito">Feito em Belo Horizonte</p>
+      </div>
+    </footer>
+
+    <dialog class="menu" id="menu" aria-label="Menu">
+      <div class="menu-topo">
+        <div class="tema" role="group" aria-label="Tema">
+          <button type="button" data-tema="auto" aria-label="Tema automático">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 5h18v11H3zM8 20h8M12 16v4" />
+            </svg>
+          </button>
+          <button type="button" data-tema="claro" aria-label="Tema claro">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              />
+            </svg>
+          </button>
+          <button type="button" data-tema="escuro" aria-label="Tema escuro">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" />
+            </svg>
+          </button>
+        </div>
+        <button type="button" class="menu-x" aria-label="Fechar menu">✕</button>
+      </div>
+      <div data-tela="links">
+        <nav class="menu-links">
+          <a href="#inicio" data-ir>Início</a>
+          <a href="#moradia" data-ir>Morar onde, uai?</a>
+          <a href="#transporte" data-ir>Uai, cadê o busão?</a>
+          <a href="#seguranca" data-ir>BH em Foco</a>
+        </nav>
+        <div class="menu-pe">
+          <button type="button" data-abrir="sobre">Sobre</button>
+          <button type="button" data-abrir="privacidade">Privacidade</button>
+        </div>
+      </div>
+      <div class="menu-texto" data-tela="sobre" hidden>
+        <h2>Sobre o Vida em BH</h2>
+        <p>
+          O Vida em BH reúne projetos gratuitos para o dia a dia em Belo Horizonte, feitos com informações
+          públicas da cidade.
+        </p>
+        <p>Nenhum deles é da Prefeitura e nenhum pede cadastro.</p>
+      </div>
+      <div class="menu-texto" data-tela="privacidade" hidden>
+        <h2>Privacidade</h2>
+        <p>O Vida em BH não pede nenhuma informação sua e não acompanha o que você faz.</p>
+        <p>Ao abrir um projeto, você vai para o site dele.</p>
+        <p>Se você escolher a tela clara ou escura, essa escolha fica guardada só no seu aparelho.</p>
+      </div>
+    </dialog>
+  </body>
+</html>

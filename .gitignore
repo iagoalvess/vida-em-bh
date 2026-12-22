@@ -1,0 +1,8 @@
+.wrangler/
+*.log
+
+# Rascunhos e anotações: só locais
+LEIAME.md
+ideias-*.html
+prototipo.html
+versoes/
