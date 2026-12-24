@@ -1,6 +1,6 @@
 # Vida em BH
 
-A central dos projetos para Belo Horizonte: [Morar onde, uai?](https://morar-onde-uai.pages.dev), [Uai, cadê o busão?](https://cadeobusao.pages.dev) e [BH em Foco](https://bh-em-foco.pages.dev).
+A central dos projetos para Belo Horizonte: [Morar em BH](https://morar-onde-uai.pages.dev), [Busão em BH](https://cadeobusao.pages.dev) e [Segurança em BH](https://bh-em-foco.pages.dev).
 
 Publicado em https://vida-em-bh.pages.dev.
 
@@ -9,7 +9,7 @@ Publicado em https://vida-em-bh.pages.dev.
 Página estática, sem build nem dependências. Tudo está em `site/`:
 
 - `index.html`: a página e os textos do menu.
-- `estilo.css`: a primeira parte é igual à do Morar onde, uai?; o que é só da central está no fim.
+- `estilo.css`: a primeira parte é igual à do Morar em BH; o que é só da central está no fim.
 - `tema.js`: aplica o tema claro ou escuro antes de a página aparecer.
 - `central.js`: menu, tema, crédito das fotos e cápsula dos temas.
 

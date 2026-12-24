@@ -1,4 +1,4 @@
-/* A primeira parte é igual à do Morar onde, uai? (site/src/estilo.css), para os projetos ficarem iguais.
+/* A primeira parte é igual à do Morar em BH (site/src/estilo.css), para os projetos ficarem iguais.
    Mudou lá, mude aqui. O que é só da central está no fim. */
 /* Fontes do protótipo, auto-hospedadas (OFL, licenças em public/fontes/). */
 @font-face {
@@ -500,7 +500,7 @@ main {
   padding: 0 60px;
 }
 
-/* Temas: a cápsula do BH em Foco. No computador fica na linha do topo e acompanha a rolagem. */
+/* Temas: a cápsula do Segurança em BH. No computador fica na linha do topo e acompanha a rolagem. */
 .seg {
   position: sticky;
   top: 12px;
