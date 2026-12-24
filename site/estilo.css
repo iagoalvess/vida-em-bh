@@ -641,7 +641,7 @@ main {
     margin: 12px auto 18px;
   }
   .seg a {
-    padding: 0 16px;
+    padding: 0 clamp(5px, 6vw - 14px, 16px);
     font-size: 14px;
   }
   .projeto {
