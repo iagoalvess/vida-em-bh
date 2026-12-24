@@ -1,6 +1,6 @@
 # Vida em BH
 
-A central dos projetos para Belo Horizonte: [Morar em BH](https://morar.lab31.com.br), [Busão em BH](https://busao.lab31.com.br) e [Segurança em BH](https://seguranca.lab31.com.br).
+A central dos projetos para Belo Horizonte: [Morar em BH](https://morar.lab31.com.br), [Busão em BH](https://busao.lab31.com.br), [Segurança em BH](https://seguranca.lab31.com.br) e [Lazer em BH](https://lazer.lab31.com.br).
 
 Publicado em https://bh.lab31.com.br.
 
@@ -30,4 +30,4 @@ Os projetos voltam para cá por dois links: "Parte do Vida em BH" no rodapé e "
 
 ## Fotos e fontes
 
-Edifício Niemeyer e vista noturna: Pedro Vilela / Ministério do Turismo, domínio público. Ônibus do MOVE: [Felipe Fernandes Ladislau](https://commons.wikimedia.org/wiki/File:Move_Articulado_BHTRANS.jpg), recortada, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br). Fontes Inter e Source Serif 4, licença OFL (em `site/fontes/`).
+Edifício Niemeyer, vista noturna e Praça da Liberdade: Pedro Vilela / Ministério do Turismo, domínio público. Ônibus do MOVE: [Felipe Fernandes Ladislau](https://commons.wikimedia.org/wiki/File:Move_Articulado_BHTRANS.jpg), recortada, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br). Fontes Inter e Source Serif 4, licença OFL (em `site/fontes/`).

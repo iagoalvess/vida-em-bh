@@ -6,7 +6,7 @@
     <title>Vida em BH · Projetos para Belo Horizonte</title>
     <meta
       name="description"
-      content="Encontre um bairro para morar, saiba quando seu ônibus chega e veja como está a segurança em Belo Horizonte. De graça e sem cadastro."
+      content="Encontre um bairro para morar, saiba quando seu ônibus chega, veja como está a segurança e descubra o que fazer em Belo Horizonte. De graça e sem cadastro."
     />
     <meta name="theme-color" content="#080808" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -41,6 +41,7 @@
           <a href="#moradia">Moradia</a>
           <a href="#transporte">Transporte</a>
           <a href="#seguranca">Segurança</a>
+          <a href="#lazer">Lazer</a>
         </nav>
         <section class="projeto" id="moradia">
           <picture>
@@ -158,6 +159,44 @@
             >
           </div>
         </section>
+        <section class="projeto" id="lazer">
+          <picture>
+            <source media="(max-width: 720px)" srcset="fotos/liberdade-celular.webp" />
+            <img src="fotos/liberdade.webp" alt="Praça da Liberdade" loading="lazy" />
+          </picture>
+          <div>
+            <h2>O que vamos fazer em BH?</h2>
+            <p>Veja cinema, shows, teatro, bares, passeios e viagens curtas em BH e região, dia a dia.</p>
+            <a class="abrir" href="https://lazer.lab31.com.br/" target="_blank" rel="noopener">
+              <img src="icones/lazer.svg" alt="" />
+              Lazer em BH
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg>
+            </a>
+          </div>
+          <div class="attr">
+            <button type="button" class="info" aria-label="Crédito da foto" aria-expanded="false">
+              <svg viewBox="0 0 18 18" width="18" height="18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="7.75" stroke="currentColor" stroke-width="1.35" />
+                <circle cx="9" cy="5.65" r="1" fill="currentColor" />
+                <path d="M9 8.4v4.15" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              </svg>
+            </button>
+            <span
+              >Praça da Liberdade · Foto de Pedro Vilela / Ministério do Turismo. Domínio
+              público.</span
+            >
+          </div>
+        </section>
       </main>
     </div>
 
@@ -246,6 +285,7 @@
           <a href="#moradia" data-ir>Morar em BH</a>
           <a href="#transporte" data-ir>Busão em BH</a>
           <a href="#seguranca" data-ir>Segurança em BH</a>
+          <a href="#lazer" data-ir>Lazer em BH</a>
         </nav>
         <div class="menu-pe">
           <button type="button" data-abrir="sobre">Sobre</button>
