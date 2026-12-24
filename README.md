@@ -1,8 +1,8 @@
 # Vida em BH
 
-A central dos projetos para Belo Horizonte: [Morar em BH](https://morar-onde-uai.pages.dev), [Busão em BH](https://cadeobusao.pages.dev) e [Segurança em BH](https://bh-em-foco.pages.dev).
+A central dos projetos para Belo Horizonte: [Morar em BH](https://morar.lab31.com.br), [Busão em BH](https://busao.lab31.com.br) e [Segurança em BH](https://seguranca.lab31.com.br).
 
-Publicado em https://vida-em-bh.pages.dev.
+Publicado em https://bh.lab31.com.br.
 
 ## Estrutura
 
